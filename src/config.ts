@@ -24,38 +24,38 @@ import { LinkPreset } from "./types/config";
 const SITE_LANG = "zh_CN"; // 语言代码，例如：'en', 'zh_CN', 'ja' 等。
 const SITE_TIMEZONE = 8; //设置你的网站时区 from -12 to 12 default in UTC+8
 export const siteConfig: SiteConfig = {
-	title: "芦花家",
-	subtitle: "Rokaの博客",
-	siteURL: "https://www.roka.ink/", // 请替换为你的站点URL，以斜杠结尾
-	siteStartDate: "2025-08-08", // 站点开始运行日期，用于站点统计组件计算运行天数
+	title: "素翎工坊",
+	subtitle: "芦花家",
+	siteURL: "https://siroukin.roka.ink/", // 请替换为你的站点URL，以斜杠结尾
+	siteStartDate: "2026-04-26", // 站点开始运行日期，用于站点统计组件计算运行天数
 
 	timeZone: SITE_TIMEZONE,
 
 	lang: SITE_LANG,
 
 	themeColor: {
-		hue: 300, // 主题色的默认色相，范围从 0 到 360。例如：红色：0，青色：200，蓝绿色：250，粉色：345
+		hue: 360, // 主题色的默认色相，范围从 0 到 360。例如：红色：0，青色：200，蓝绿色：250，粉色：345
 		fixed: true, // 对访问者隐藏主题色选择器
 	},
 
 	// 特色页面开关配置（关闭未使用的页面有助于提升 SEO，关闭后请记得在 navbarConfig 中移除对应链接）
 	featurePages: {
-		anime: true, // 番剧页面开关
-		diary: true, // 日记页面开关
+		anime: false, // 番剧页面开关
+		diary: false, // 日记页面开关
 		friends: true, // 友链页面开关
-		projects: true, // 项目页面开关
-		skills: true, // 技能页面开关
-		timeline: true, // 时间线页面开关
-		albums: true, // 相册页面开关
-		devices: true, // 设备页面开关
+		projects: false, // 项目页面开关
+		skills: false, // 技能页面开关
+		timeline: false, // 时间线页面开关
+		albums: false, // 相册页面开关
+		devices: false, // 设备页面开关
 	},
 
 	// 顶栏标题配置
 	navbarTitle: {
 		// 显示模式："text-icon" 显示图标+文本，"logo" 仅显示Logo
-		mode: "logo",
+		mode: "text-icon",
 		// 顶栏标题文本
-		text: "Roka's room",
+		text: "素翎工坊",
 		// 顶栏标题图标路径，默认使用 public/assets/home/home.webp
 		icon: "assets/home/home.png",
 		// 网站Logo图片路径
@@ -96,7 +96,7 @@ export const siteConfig: SiteConfig = {
 		// 注意：如果侧边栏配置启用了"both"双侧边栏，则无法使用文章列表"grid"网格（双列）布局
 		defaultMode: "list",
 		// 是否允许用户切换布局
-		allowSwitch: true,
+		allowSwitch: false,
 		// 文章列表页分类导航条配置
 		categoryBar: {
 			enable: true, // 是否在文章列表页显示分类导航条
@@ -124,22 +124,8 @@ export const siteConfig: SiteConfig = {
 	banner: {
 		// 支持单张图片或图片数组，当数组长度 > 1 时自动启用轮播
 		src: {
-			desktop: [
-				"/assets/desktop-banner/pc01.jpg",
-				"/assets/desktop-banner/pc02.jpg",
-				"/assets/desktop-banner/pc03.jpg",
-				"/assets/desktop-banner/pc04.jpg",
-				"/assets/desktop-banner/pc05.jpg",
-				"/assets/desktop-banner/pc06.jpg",
-			], // 桌面横幅图片
-			mobile: [
-				"/assets/mobile-banner/pe01.jpg",
-				"/assets/mobile-banner/pe02.jpg",
-				"/assets/mobile-banner/pe03.jpg",
-				"/assets/mobile-banner/pe04.jpg",
-				"/assets/mobile-banner/pe05.jpg",
-				"/assets/mobile-banner/pe06.jpg",
-			], // 移动横幅图片
+			desktop: ["/assets/desktop-banner/siroukin.png"], // 桌面横幅图片
+			mobile: ["/assets/mobile-banner/siroukin.png"], // 移动横幅图片
 		}, // 使用本地横幅图片
 
 		position: "center", // 等同于 object-position，仅支持 'top', 'center', 'bottom'。默认为 'center'
@@ -151,8 +137,8 @@ export const siteConfig: SiteConfig = {
 
 		waves: {
 			enable: true, // 是否启用水波纹效果（注意：此功能性能开销较大）
-			performanceMode: false, // 性能模式：减少动画复杂度(性能提升40%)
-			mobileDisable: true, // 移动端禁用
+			performanceMode: true, // 性能模式：减少动画复杂度(性能提升40%)
+			mobileDisable: false, // 移动端禁用
 		},
 
 		// PicFlow API支持(智能图片API)
@@ -166,14 +152,14 @@ export const siteConfig: SiteConfig = {
 
 		homeText: {
 			enable: true, // 在主页显示自定义文本
-			title: "欢迎回家~", // 主页横幅主标题
+			title: "Siroukin Team", // 主页横幅主标题
 
 			subtitle: [
-				"特別なことはないけど、君がいると十分です",
-				"今でもあなたは私の光",
-				"君ってさ、知らないうちに私の毎日になってたよ",
-				"君と話すと、なんか毎日がちょっと楽しくなるんだ",
-				"今日はなんでもない日。でも、ちょっとだけいい日",
+				"一隅偏安的技术与幻想之乡",
+				"这里是一处小小的驿站，供以代码为诗、以创意为马的旅人歇脚",
+				"我们因对「创造」的纯粹热爱而相聚",
+				"在「零」与「一」的经纬中，编织逻辑与美的梦",
+				"愿这里能成为你分享困惑、收获启迪的归所",
 			],
 			typewriter: {
 				enable: true, // 启用副标题打字机效果
@@ -248,22 +234,8 @@ export const siteConfig: SiteConfig = {
 };
 export const fullscreenWallpaperConfig: FullscreenWallpaperConfig = {
 	src: {
-		desktop: [
-			"/assets/desktop-banner/pc01.jpg",
-			"/assets/desktop-banner/pc02.jpg",
-			"/assets/desktop-banner/pc03.jpg",
-			"/assets/desktop-banner/pc04.jpg",
-			"/assets/desktop-banner/pc05.jpg",
-			"/assets/desktop-banner/pc06.jpg",
-		], // 桌面横幅图片
-		mobile: [
-			"/assets/mobile-banner/pe01.jpg",
-			"/assets/mobile-banner/pe02.jpg",
-			"/assets/mobile-banner/pe03.jpg",
-			"/assets/mobile-banner/pe04.jpg",
-			"/assets/mobile-banner/pe05.jpg",
-			"/assets/mobile-banner/pe06.jpg",
-		], // 移动横幅图片
+		desktop: ["/assets/desktop-banner/siroukin.png"], // 桌面横幅图片
+		mobile: ["/assets/mobile-banner/siroukin.png"], // 移动横幅图片
 	}, // 使用本地横幅图片
 	position: "center", // 壁纸位置，等同于 object-position
 	carousel: {
@@ -281,59 +253,6 @@ export const navBarConfig: NavBarConfig = {
 		LinkPreset.Archive,
 		// 支持自定义导航栏链接，支持多级菜单
 		{
-			name: "Links",
-			url: "/links/",
-			icon: "material-symbols:link",
-			children: [
-				{
-					name: "GitHub",
-					url: "https://github.com/YS-110509",
-					external: true,
-					icon: "fa7-brands:github",
-				},
-				{
-					name: "Bilibili",
-					url: "https://space.bilibili.com/1178950358",
-					external: true,
-					icon: "fa7-brands:bilibili",
-				},
-				{
-					name: "Gitee",
-					url: "https://gitee.com/sakurajimaroka",
-					external: true,
-					icon: "mdi:git",
-				},
-			],
-		},
-		{
-			name: "My",
-			url: "/content/",
-			icon: "material-symbols:person",
-			children: [
-				{
-					name: "Anime",
-					url: "/anime/",
-					icon: "material-symbols:movie",
-				},
-				{
-					name: "Diary",
-					url: "/diary/",
-					icon: "material-symbols:book",
-				},
-				{
-					name: "Gallery",
-					url: "/albums/",
-					icon: "material-symbols:photo-library",
-				},
-				{
-					name: "Devices",
-					url: "/devices/",
-					icon: "material-symbols:devices",
-					external: false,
-				},
-			],
-		},
-		{
 			name: "About",
 			url: "/content/",
 			icon: "material-symbols:info",
@@ -350,54 +269,22 @@ export const navBarConfig: NavBarConfig = {
 				},
 			],
 		},
-		{
-			name: "Others",
-			url: "#",
-			icon: "material-symbols:more-horiz",
-			children: [
-				{
-					name: "Projects",
-					url: "/projects/",
-					icon: "material-symbols:work",
-				},
-				{
-					name: "Skills",
-					url: "/skills/",
-					icon: "material-symbols:psychology",
-				},
-				{
-					name: "Timeline",
-					url: "/timeline/",
-					icon: "material-symbols:timeline",
-				},
-			],
-		},
 	],
 };
 
 export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar.webp", // 相对于 /src 目录。如果以 '/' 开头，则相对于 /public 目录
-	name: "さくらじま ろか",
-	bio: "享受美食的时候，烦恼什么的都烟消云散啦～",
+	name: "Siroukin Team",
+	bio: "一隅偏安的技术与幻想之乡",
 	typewriter: {
 		enable: true, // 启用个人简介打字机效果
 		speed: 80, // 打字速度（毫秒）
 	},
 	links: [
 		{
-			name: "Bilibili",
-			icon: "fa7-brands:bilibili",
-			url: "https://space.bilibili.com/1178950358",
-		},
-		{
-			name: "Gitee",
-			icon: "mdi:git",
-			url: "https://gitee.com/sakurajimaroka",
-		},
-		{
-			name: "GitHub",
-			icon: "fa7-brands:github",
-			url: "https://github.com/YS-110509",
+			name: "QQ",
+			icon: "fa7-brands:qq",
+			url: "https://qm.qq.com/q/4GAKbr58ME",
 		},
 	],
 };
@@ -410,7 +297,7 @@ export const licenseConfig: LicenseConfig = {
 
 // Permalink 固定链接配置
 export const permalinkConfig: PermalinkConfig = {
-	enable: false, // 是否启用全局 permalink 功能，关闭时使用默认的文件名作为链接
+	enable: true, // 是否启用全局 permalink 功能，关闭时使用默认的文件名作为链接
 	/**
 	 * permalink 格式模板
 	 * 支持的占位符：
@@ -433,7 +320,7 @@ export const permalinkConfig: PermalinkConfig = {
 	 *
 	 * 注意：支持使用斜杠 "/" 构建嵌套路径。
 	 */
-	format: "%postname%", // 默认使用文件名
+	format: "%year%/%monthnum%/%post_id%-%postname%", // 默认使用文件名
 };
 
 export const expressiveCodeConfig: ExpressiveCodeConfig = {
@@ -445,7 +332,7 @@ export const expressiveCodeConfig: ExpressiveCodeConfig = {
 };
 
 export const commentConfig: CommentConfig = {
-	enable: false, // 启用评论功能。当设置为 false 时，评论组件将不会显示在文章区域。
+	enable: true, // 启用评论功能。当设置为 false 时，评论组件将不会显示在文章区域。
 	system: "twikoo", // 评论系统选择: "twikoo" | "giscus"
 	twikoo: {
 		envId: "https://twikoo.roka.ink/",
@@ -472,12 +359,12 @@ export const shareConfig: ShareConfig = {
 };
 
 export const announcementConfig: AnnouncementConfig = {
-	title: "本站公告", // 公告标题，填空使用i18n字符串Key.announcement
-	content: "26年4月5日已修复音乐播放器功能; 祝大家在芦花家玩得开心~", // 公告内容
+	title: "近期公告", // 公告标题，填空使用i18n字符串Key.announcement
+	content: "Siroukin Team中文站素翎工坊已于5月1日上线！", // 公告内容
 	closable: false, // 允许用户关闭公告
 	link: {
 		enable: true, // 启用链接
-		text: "关于本站", // 链接文本
+		text: "关于我们", // 链接文本
 		url: "/about/", // 链接 URL
 		external: false, // 内部链接
 	},
@@ -638,7 +525,7 @@ export const sidebarLayoutConfig: SidebarLayoutConfig = {
 };
 
 export const sakuraConfig: SakuraConfig = {
-	enable: false, // 默认关闭樱花特效
+	enable: true, // 默认关闭樱花特效
 	sakuraNum: 21, // 樱花数量
 	limitTimes: -1, // 樱花越界限制次数，-1为无限循环
 	size: {

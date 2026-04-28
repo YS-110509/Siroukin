@@ -21,13 +21,12 @@ export interface Project {
 
 export const projectsData: Project[] = [
 	{
-		id: "old-dshcacg",
-		title: "旧版 大上海城二次元交流群网站",
-		description:
-			"服务于郑州·大上海城二次元文化交流群的宣传官网(已停止更新)，由管理层企划并作为一周年纪念特别礼送给所有的郑州二次元老师们。该网站拥有介绍、公告、分享、社区等功能。",
+		id: "dshcacg",
+		title: "郑州大上海城二次元文化官网",
+		description: "服务于郑州·大上海城二次元文化交流群的官网。",
 		image: "",
 		category: "web",
-		techStack: ["HTML5", "JavaScript", "CSS"],
+		techStack: ["Astor", "", "CSS"],
 		status: "completed",
 		sourceCode: "https://github.com/dshcacg/acg/", // 更改为GitHub链接
 		visitUrl: "https://dshcacg.fun", // 添加前往项目链接
